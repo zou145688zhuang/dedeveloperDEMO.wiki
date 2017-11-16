@@ -1,32 +1,7 @@
 <article class="markdown-body entry-content" itemprop="text"><h2><a href="#高仿新浪微博客户端" aria-hidden="true" class="anchor" id="user-content-高仿新浪微博客户端"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>高仿新浪微博客户端</h2>
 <p><strong>一款独立开发的第三方新浪微博客户端，在还原了官方微博的UI的同时，加入更多不同于官方微博的新特性，给用户带来更加流畅，没有广告的体验，现在任意用户均可以登录微博进行体验</strong></p>
 <p><a href="https://raw.githubusercontent.com/wenmingvs/WeiBo/master/weiSwift/src/main/res/mipmap-xxxhdpi-v4/ic_launcher.png" target="_blank"><img src="https://raw.githubusercontent.com/wenmingvs/WeiBo/master/weiSwift/src/main/res/mipmap-xxxhdpi-v4/ic_launcher.png" alt="" style="max-width:100%;"></a></p>
-<p><strong>2016.8.15更新 -----【新特性】下滑浏览微博的时候，会自动隐藏顶部和底部的导航栏，给用户更多的浏览控件</strong><br>
-<strong>2016.8.10更新 -----【新特性】自动把时间线上的图片扩展到屏幕大小，不要留下空白区域，让时间线显得更加丰富</strong><br>
-<strong>2016.8.01更新 -----【稳定性】提高了稳定性，修复了一系列设备自动提交到GitHub上的崩溃issue</strong><br>
-<strong>2016.7.25更新 -----【新特性】重新设计了一个新的<a href="https://raw.githubusercontent.com/wenmingvs/WeiBo/master/weiSwift/src/main/res/mipmap-xxxhdpi-v4/ic_launcher.png">Logo</a>作为App图标</strong><br>
-<strong>2016.7.15更新 -----【新特性】在时间线上直接播放Gif图，并且在低端设备也能流畅地浏览高清长图了</strong><br>
-<strong>2016.7.10更新 -----【统计模块】引入我自己写的<a href="https://github.com/wenmingvs/LogReport">崩溃信息收集框架</a>，自动提交崩溃到GitHub的issue中</strong><br>
-<strong>2016.6.30更新 -----【主页模块】点击头像后支持查看用户的详细信息，包括发过的微博和用户相册</strong><br>
-<strong>2016.6.28更新 -----【新特性】支持全局侧滑退出页面</strong><br>
-<strong>2016.6.26更新 -----【主页模块】支持查看单条微博的转发信息和评论信息，并且支持评论回复和转发功能了</strong><br>
-<strong>2016.6.23更新 -----【主页模块】对于发微博的一系列UI细节修复</strong><br>
-<strong>2016.6.20更新 -----【主页模块】一系列bug修复，包括小屏设备上bottombar文字显示不全的问题与gif不显示的问题等等</strong><br>
-<strong>2016.6.19更新 -----【主页模块】支持关注和取消关注</strong><br>
-<strong>2016.6.15更新 -----【主页模块】支持显示微博表情/纠正140个字的计算方法</strong><br>
-<strong>2016.6.12更新 -----【主页模块】点击微博右上角的箭头后，支持在弹窗中收藏微博，删除微博以及关注或者取消关注某人</strong><br>
-<strong>2016.6.02更新 -----【稳定性】修复网友反馈的一系列Bug，提高了稳定性</strong><br>
-<strong>2016.5.26更新 -----【消息模块】支持@我的消息和评论消息的分组查看</strong><br>
-<strong>2016.5.19更新 -----【设置模块】支持多账号登录与切换</strong><br>
-<strong>2016.5.15更新 -----【重构】使用MVP模式重构关键代码，改善Fragment/Activity逻辑复杂的问题</strong><br>
-<strong>2016.5.12更新 -----【黑魔法】使户用黑魔法突破接口请求限制，任意用户都可以登录微博了</strong><br>
-<strong>2016.5.08更新 -----【主页模块】支持查看微博评论</strong><br>
-<strong>2016.5.06更新 -----【发微博模块】支持发送图文微博，新增图片选择器</strong><br>
-<strong>2016.5.02更新 -----【主页模块】支持浏览微博的图片细节，包括长微博，Gif等</strong><br>
-<strong>2016.4.28更新 -----【发现模块】支持查看热门微博</strong><br>
-<strong>2016.4.26更新 -----【消息模块】支持查看@消息，评论消息，修复大量Bug</strong><br>
-<strong>2016.4.23更新 -----【主页模块】支持显示加V标签，修复异步下载头像引起的布局闪烁问题</strong><br>
-<strong>2016.4.20更新 -----【主页模块】支持浏览图文微博</strong></p>
+
 <h2><a href="#快速下载体验" aria-hidden="true" class="anchor" id="user-content-快速下载体验"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>快速下载体验</h2>
 <p><a href="https://pan.baidu.com/s/1boXV7dX">百度网盘</a></p>
 <h2><a href="#主页模块" aria-hidden="true" class="anchor" id="user-content-主页模块"><svg aria-hidden="true" class="octicon octicon-link" height="16" version="1.1" viewBox="0 0 16 16" width="16"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>主页模块</h2>
