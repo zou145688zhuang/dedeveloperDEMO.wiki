@@ -22,13 +22,14 @@
 <h4 id="ios_ui">UI篇</h4>
 <ul>
 <li><a href="https://github.com/Instagram/IGListKit">IGListKit一个数据驱动的UICollectionView框架，用于构建快速和灵活的列表</a></li>
+<li><a href="https://github.com/danielgindi/Charts">Charts以一款用于绘制图表的框架，可以绘制柱状图、折线图、K线图、饼状图等.</a></li>
+
 <li><a href="https://github.com/QMUI/QMUI_iOS">QMUI_iOS腾讯开源，提高项目 UI 开发效率的解决方案</a></li>
 <li><a href="https://github.com/xmartlabs/XLForm">XLForm-灵活和强大的iOS库来创建动态的表观形态</a></li>
 <li><a href="https://github.com/jsfu/JSDropDownMenu"> JSDropDownMenu-类似美团的下拉菜单</a></li>
 <li><a href="https://github.com/SnapKit/Masonry"> Masonry-iOS自动布局框架</a></li>
 <li><a href="https://github.com/ibireme/YYKit"> YYKit 是一组庞大、功能丰富的 iOS 组件</a></li>
 <li><a href="https://github.com/WenchaoD/FSCalendar"> FSCalendar 是一款开源iOS日历控件</a></li>
-<li><a href="https://github.com/MxABC/LBXScan"> LBXScan -iOS 二维码、条形码</a></li>
 <li><a href="https://github.com/ko1o/PYSearch"> PYSearch 一个非常优雅的搜索控制器iOS框架</a></li>
 <li><a href="https://github.com/gsdios/SDCycleScrollView"> SDCycleScrollView - 无限循环自动图片轮播器</a></li>
 <li><a href="https://github.com/zou145688zhuang/RESideMenu"> RESideMenu--抽屉侧边栏</a></li>
@@ -58,6 +59,7 @@
 </ul>
 </a><h4 id="image">图像</h4>
 <ul>
+<li><a href="https://github.com/MxABC/LBXScan"> LBXScan -iOS 二维码、条形码</a></li>
 <li><a href="https://github.com/rs/SDWebImage"> SDWebImage--加载网络图片</a>  </li>
 <li><a href="https://github.com/mwaterfall/MWPhotoBrowser"> MWPhotoBrowser - 一个非常不错的照片浏览器</a>  </li>
 <li><a href="https://github.com/banchichen/TZImagePickerController"> TZImagePickerController 一个支持多选、选原图和视频的图片选择器，同时有预览功能</a>  </li>
