@@ -39,7 +39,7 @@
 <li><a href="https://github.com/zou145688zhuang/Popover"> Popover--类似QQ和微信消息页面的右上角微型菜单弹窗</a></li>
 <li><a href="https://github.com/nicklockwood/iCarousel"> iCarousel--UICollectionViewLayout各种效果</a></li>
 <li><a href="https://github.com/12207480/TYPagerController"> TYPagerController--页面滚动视图和控制器，简单，自定义高，并有许多选项卡样式</a></li>
-<li><a href="https://github.com/zou145688zhuang/DZNEmptyDataSet"> DZNEmptyDataSet--当UITableView/UICollectionView视图没有内容显示时，显示空数据view</a></li>
+<li><a href="https://github.com/dzenbot/DZNEmptyDataSet"> DZNEmptyDataSet--当UITableView/UICollectionView视图没有内容显示时，显示空数据view</a></li>
 <li><a href="https://github.com/CoderZhuXH/XHLaunchAd"> XHLaunchAd--开屏广告、启动广告解决方案-支持静态/动态图片广告,mp4视频广告,全屏/半屏广告、兼容iPhone/iPad.</a></li>
 </ul>
 </a><h4 id="ios_network">网络篇</h4>
